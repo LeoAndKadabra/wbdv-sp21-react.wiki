@@ -2,7 +2,7 @@ Welcome to the wbdv-sp21-react wiki!
 
 
 ## Detail Page
- `/detail/:imdbId` 
+ `/details/:imdbId` 
 
 The detail page will be rendered when an user click on a title of a movie in the summary list, or when the user roll a dice. It could also be rendered if user directly query API /detail/:imdbId, though it's not the designed usage.
 
