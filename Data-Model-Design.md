@@ -1,0 +1,1 @@
+[https://lucid.app/lucidchart/invitations/accept/inv_79b982c9-7d4a-456b-aad3-02c700d60b0a?viewport_loc=-24%2C183%2C1766%2C781%2C0_0](Model Design)
